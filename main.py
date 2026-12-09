@@ -1,6 +1,7 @@
 """make.fun entry: ETH Tomorrow - Sharpest Price Call Wins.
 Writes a 1-2 sentence ETH call (direction, catalyst, invalidation level)
-to /output/entry.txt. ETH spot was $1,444.40 when the call was written.
+to /output/entry.txt. ETH spot was $1,444.40 when this call was written,
+on 2026-12-09, for tomorrow's session.
 """
 import os
 
