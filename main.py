@@ -6,8 +6,8 @@ import os
 
 LINE = (
     "ETH grinds up to $1,512 by tomorrow's close: steady ETF inflows keep "
-    "absorbing every dip while crowded shorts parked under $1,400 fund the "
-    "squeeze. I am wrong on a 4H close below $1,398."
+    "absorbing every dip, and the crowded shorts parked under $1,400 end up "
+    "funding the squeeze. I am wrong on a 4H close below $1,398."
 )
 
 def main() -> None:
